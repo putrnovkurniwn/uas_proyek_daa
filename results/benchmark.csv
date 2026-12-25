@@ -1,0 +1,25 @@
+tugas,algoritma,ukuran,ms,mb,rekursi,hasil,kantor,lapangan
+rute,Divide and Conquer,"50 node, 49 edge, tujuan 1035",0.1,0.012,1,139,Ya,Ya
+rute,Greedy (Dijkstra),"50 node, 49 edge, tujuan 1035",0.05,0.008,0,139,Ya,Ya
+rute,Divide and Conquer,"250 node, 363 edge, tujuan 4501",0.55,0.055,3,177,Ya,Ya
+rute,Greedy (Dijkstra),"250 node, 363 edge, tujuan 4501",0.15,0.036,0,177,Ya,Ya
+rute,Divide and Conquer,"1000 node, 2883 edge, tujuan 4900",4.19,0.238,5,349,Ya,Ya
+rute,Greedy (Dijkstra),"1000 node, 2883 edge, tujuan 4900",1.04,0.152,0,349,Ya,Ya
+rute,Divide and Conquer,"5000 node, 50000 edge, tujuan 304",84.13,1.915,8,450,Ya,Ya
+rute,Greedy (Dijkstra),"5000 node, 50000 edge, tujuan 304",22.16,0.947,0,450,Ya,Ya
+barang,DP tabel penuh,"15 barang, W=150",0.32,0.057,0,2637,Ya,Ya
+barang,DP hemat memori,"15 barang, W=150",0.47,0.008,0,2637,Ya,Ya
+barang,Backtracking,"15 barang, W=150",11.7,0.002,16,2637,Ya,Ya
+barang,Branch and bound,"15 barang, W=150",0.06,0.004,0,2637,Ya,Ya
+barang,DP tabel penuh,"100 barang, W=1000",15.35,2.523,0,17204,Ya,Ya
+barang,DP hemat memori,"100 barang, W=1000",20.99,0.058,0,17204,Ya,Ya
+barang,Backtracking,"100 barang, W=1000",10000.57,0.01,101,12427 (belum terbukti optimal),Tidak (waktu habis),Tidak
+barang,Branch and bound,"100 barang, W=1000",0.71,0.026,0,17204,Ya,Ya
+barang,DP tabel penuh,"500 barang, W=5000",472.61,64.572,0,90037,Ya,Tidak
+barang,DP hemat memori,"500 barang, W=5000",590.36,0.526,0,90037,Ya,Tidak
+barang,Backtracking,"500 barang, W=5000",10000.35,0.043,501,50320 (belum terbukti optimal),Tidak (waktu habis),Tidak
+barang,Branch and bound,"500 barang, W=5000",3.28,0.102,0,90037,Ya,Ya
+barang,DP tabel penuh,"2000 barang, W=20000",6816.97,1028.02,0,367476,Ya,Tidak
+barang,DP hemat memori,"2000 barang, W=20000",9248.03,5.675,0,367476,Ya,Tidak
+barang,Backtracking,"2000 barang, W=20000",,,>1000,,Tidak (RecursionError),Tidak (RecursionError)
+barang,Branch and bound,"2000 barang, W=20000",6.69,0.418,0,367476,Ya,Ya

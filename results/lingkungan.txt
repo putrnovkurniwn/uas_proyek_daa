@@ -1,0 +1,2 @@
+Python 3.14.7 on Windows-11-10.0.26300-SP0
+Memori data termuat: graf 5.96 MB, barang 0.27 MB
